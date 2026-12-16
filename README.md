@@ -1,211 +1,147 @@
-⚡ ZERTAL TERMINAL
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/VERSION-V1.1.0-00D9FF?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/RELEASE_YEAR-2026-7B61FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/PLATFORM-TERMUX-00C853?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/SHELL-FISH-FF8C00?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STATUS-ACTIVE-00C853?style=for-the-badge" />
-</p><h3 align="center">
-  A Different Terminal Experience.
-</h3><p align="center">
-  <b>Not just a shell. It's your own terminal identity.</b>
-</p>---
+# ⚡ ZERTAL TERMINAL
 
-◈ INTRODUCTION
+**A personalized terminal environment for Termux.**
 
-ZERTAL TERMINAL is a customized terminal environment designed specifically for Termux, built to transform the ordinary command-line experience into a cleaner, more distinctive, and personalized workspace.
+[![Version](https://img.shields.io/badge/version-V1.1.0-7C3AED?style=flat-square)](https://github.com/Ahora-ir/Zertal-Terminal)
+[![Year](https://img.shields.io/badge/year-2026-2563EB?style=flat-square)](https://github.com/Ahora-ir/Zertal-Terminal)
+[![Platform](https://img.shields.io/badge/platform-Termux-16A34A?style=flat-square&logo=android&logoColor=white)](https://termux.dev/)
+[![Shell](https://img.shields.io/badge/shell-Fish-0891B2?style=flat-square)](https://fishshell.com/)
 
-Powered by Fish Shell, ZERTAL introduces a custom terminal identity through its dedicated ASCII branding, colored command prompt, and real-time system information.
-
-The project focuses on combining visual identity with practical functionality — bringing essential device information directly into your terminal without unnecessary complexity.
-
-Every time you open Termux, ZERTAL is there.
-
-Your environment. Your workflow. Your identity.
+</div>
 
 ---
 
-◈ CORE FEATURES
+## ✦ Overview
 
-FEATURE| DESCRIPTION
-⚡ Custom Branding| Dedicated ZERTAL ASCII logo displayed at startup.
-🎨 Colored Prompt| A customized command prompt with a distinctive appearance.
-🕒 Live Clock| Displays the current time directly in the terminal.
-🔋 Battery Monitor| Shows battery percentage when Termux:API support is available.
-🧠 Memory Monitor| Displays used and total system memory.
-💾 Storage Monitor| Provides information about used and total storage.
-🐚 Fish Shell| Uses Fish as the customized command-line environment.
-🚀 Auto Startup| Automatically launches the customized shell when a new Termux session starts.
-🪶 Lightweight Design| Built with shell scripts and standard Termux utilities.
+**ZERTAL TERMINAL** gives your Termux environment a distinctive identity.
 
----
+Built around **Fish Shell**, it brings together a custom startup banner, a personalized command prompt, and useful device information in one lightweight terminal setup.
 
-◈ VISUAL IDENTITY
+The goal is simple: make the command line feel cleaner, more informative, and unmistakably yours — without turning it into a heavy graphical interface.
 
-ZERTAL TERMINAL is designed around a simple idea:
+## ✦ Features
 
-A terminal should be more than a place to execute commands.
+- **Custom ZERTAL banner** — a recognizable startup identity.
+- **Personalized prompt** — a colored command prompt for a cleaner shell experience.
+- **Clock display** — current time shown in the terminal.
+- **Battery information** — battery status when Termux:API is available.
+- **Memory information** — RAM usage details.
+- **Storage information** — device storage details.
+- **Fish Shell integration** — a customized Fish environment.
+- **Automatic startup** — launches the configured shell when a new Termux session starts.
 
-Its custom startup banner, personalized prompt, and system information create a recognizable environment while keeping the terminal practical for everyday use.
+## ✦ Preview
 
-- Minimal and recognizable interface.
-- Dedicated ZERTAL visual identity.
-- Organized terminal information.
-- No unnecessary graphical overhead.
+<!-- Add your terminal screenshot to the repository (for example: assets/preview.jpg),
+     then replace the path below with its exact filename. -->
 
----
+<!--
+<div align="center">
+  <img src="assets/preview.jpg" width="850" alt="ZERTAL TERMINAL preview">
+</div>
+-->
 
-◈ SYSTEM REQUIREMENTS
+## ✦ Requirements
 
-Before installation, make sure your environment meets the following requirements:
+- Android with [Termux](https://termux.dev/) installed.
+- An internet connection for downloading the project and packages.
+- Termux packages required by the installer.
+- **Termux:API** and its Android companion app for battery information (optional).
 
-- Android device.
-- Termux installed and working.
-- Active internet connection during installation.
-- Git, Fish, Curl, Coreutils, and Procps packages.
-- Termux:API companion application for battery information (optional).
+> [!IMPORTANT]
+> ZERTAL TERMINAL is a shell customization for Termux. It is not a standalone Android application or a replacement for Termux.
 
-«[!IMPORTANT]
-This project is designed for Termux. It is not a standalone Android application, Linux distribution, or graphical terminal emulator.»
+> [!NOTE]
+> Battery information depends on Termux:API being installed and available. Other system information depends on the commands and permissions available in your Termux environment.
 
----
+## ✦ Installation
 
-◈ INSTALLATION
+Run these commands in Termux:
 
-Installation is straightforward. Run the following commands in Termux in the given order.
-
-01 — Update Termux
-
+**1. Update packages**
+```bash
 pkg update -y && pkg upgrade -y
+```
 
-02 — Install dependencies
+**2. Install Git**
+```bash
+pkg install git -y
+```
 
-pkg install -y git curl fish coreutils procps
-
-03 — Clone the repository
-
+**3. Clone the repository**
+```bash
 git clone https://github.com/Ahora-ir/Zertal-Terminal.git
+```
 
-04 — Enter the project directory
-
+**4. Open the project directory**
+```bash
 cd Zertal-Terminal
+```
 
-05 — Execute the installer
-
+**5. Run the installer**
+```bash
 bash install.sh
+```
 
-06 — Restart Termux
+Close and reopen Termux after installation.
 
-Close Termux completely and open it again.
+> [!TIP]
+> If battery details are missing, install the Termux:API package in Termux and the matching Termux:API application on Android.
 
-<details>
-<summary><b>⚙️ Installation Notes</b></summary>- Follow the installation steps in order.
-- Do not close Termux while the installation is running.
-- Battery information may require the separate Termux:API Android application.
-- If Fish does not start automatically, check the shell startup configuration and installation output.
+## ✦ Project Structure
 
-</details>---
-
-◈ HOW IT WORKS
-
-ZERTAL TERMINAL uses a small collection of shell scripts to configure the terminal environment.
-
-"install.sh"
-
-The installation script prepares the required environment, configures Fish, and applies the terminal startup settings.
-
-"zertal_terminal.fish"
-
-The Fish configuration contains the terminal's visual identity and customized prompt behavior.
-
-Startup Process
-
-When a new Termux session starts, the configured shell environment launches Fish and displays the ZERTAL interface.
-
----
-
-◈ PROJECT STRUCTURE
-
+```text
 Zertal-Terminal/
-│
 ├── install.sh
-│
 ├── zertal_terminal.fish
-│
 └── README.md
+```
 
-FILE| PURPOSE
-"install.sh"| Installation and environment configuration.
-"zertal_terminal.fish"| Custom Fish terminal interface and prompt.
-"README.md"| Project documentation.
+| File | Description |
+| --- | --- |
+| `install.sh` | Installs and configures the terminal environment. |
+| `zertal_terminal.fish` | Contains the customized Fish terminal interface. |
+| `README.md` | Project documentation. |
+
+## ✦ Troubleshooting
+
+> [!WARNING]
+> The installer changes shell startup configuration. If you have custom Termux startup settings, keep a backup before installing.
+
+- **Fish does not start:** check that the installation completed and that Fish is installed.
+- **Battery information is unavailable:** check the Termux:API package and Android companion app.
+- **System details are missing:** verify that the required Termux utilities are installed and accessible.
+
+## ✦ Project Details
+
+| Item | Information |
+| --- | --- |
+| Project | ZERTAL TERMINAL |
+| Version | `V1.1.0` |
+| Release year | `2026` |
+| Platform | Android / Termux |
+| Shell | Fish |
+| Developer | AHURA |
+| Brand | ZERTAL |
+
+## ✦ Connect
+
+<div align="center">
+
+[![Telegram](https://img.shields.io/badge/Telegram-%40Zertal__ir-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Zertal_ir)
+[![Rubika](https://img.shields.io/badge/Rubika-%40Zertal__ir-0EA5E9?style=flat-square)](https://rubika.ir/Zertal_ir)
+[![GitHub](https://img.shields.io/badge/GitHub-Ahora--ir-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ahora-ir)
+
+</div>
 
 ---
 
-◈ TROUBLESHOOTING
+<div align="center">
 
-<details>
-<summary><b>Git clone fails</b></summary>Check your internet connection and try cloning the repository again.
+**ZERTAL — DESIGNED WITH PURPOSE. BUILT WITH IDENTITY.**
 
-</details><details>
-<summary><b>Battery percentage is not displayed</b></summary>Make sure Termux:API support is available and the companion Android application is installed.
+© 2026 ZERTAL · All rights reserved.
 
-</details><details>
-<summary><b>Fish does not start automatically</b></summary>Check whether the installation completed successfully and verify the Bash startup configuration.
-
-</details><details>
-<summary><b>System information is missing</b></summary>Check that the required Termux packages were installed correctly and that the corresponding system commands are available.
-
-</details>---
-
-◈ PROJECT INFORMATION
-
-PROPERTY| VALUE
-Project| ZERTAL TERMINAL
-Version| V1.1.0
-Release Year| 2026
-Platform| Android / Termux
-Shell Environment| Fish Shell
-Project Type| Terminal Customization
-Developer| AHURA
-Organization| ZERTAL
-
----
-
-◈ PROJECT LINKS
-
-<p align="center">
-  <a href="https://github.com/Ahora-ir/Zertal-Terminal">
-    <img src="https://img.shields.io/badge/GITHUB-SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://github.com/Ahora-ir">
-    <img src="https://img.shields.io/badge/DEVELOPER-AHORA--IR-24292F?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p><p align="center">
-  <a href="https://t.me/Zertal_ir">
-    <img src="https://img.shields.io/badge/TELEGRAM-@Zertal__ir-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="https://rubika.ir/Zertal_ir">
-    <img src="https://img.shields.io/badge/RUBIKA-@Zertal__ir-00AEEF?style=for-the-badge" />
-  </a>
-</p>---
-
-◈ DEVELOPER
-
-<p align="center">
-  <b>AHURA</b>
-  <br>
-  Founder of ZERTAL
-  <br><br>
-  <code>DESIGNED WITH PURPOSE. BUILT WITH IDENTITY.</code>
-</p>---
-
-<p align="center">
-  <b>ZERTAL TERMINAL</b>
-  <br>
-  <i>Your terminal. Your style. Your identity.</i>
-  <br><br>
-  <b>© 2026 ZERTAL — ALL RIGHTS RESERVED.</b>
-  <br>
-  🇮🇷 پاینده باد ایران
-</p>
+</div>
