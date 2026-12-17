@@ -25,6 +25,10 @@
 
 ## ◈ 01 — PROJECT OVERVIEW
 
+<p align="center">  
+  <img src="Screenshot_۲۰۲۶۱۲۱۷_۰۳۱۸۰۱_Termux.jpg" width="700">  
+</p>
+
 **ZERTAL TERMINAL** is a customized Android terminal environment developed to bring a more distinctive, informative, and personalized experience to **Termux**.
 
 Built around **Fish Shell**, ZERTAL combines a custom terminal identity with useful device information and an automatically launched shell environment. It is designed for users who spend time in the command line and want their terminal to feel organized, recognizable, and ready whenever they open Termux.
@@ -398,3 +402,7 @@ Building tools, terminal experiences, and software with a focus on identity, sim
 © 2026 ZERTAL — All rights reserved.
 
 </div>
+
+##  PROJECT LANGUAGES
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ahora-ir&repo=Zertal-Terminal&layout=compact&theme=dark)](https://github.com/Ahora-ir/Zertal-Terminal)
