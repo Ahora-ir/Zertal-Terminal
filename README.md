@@ -25,8 +25,8 @@
 
 ## ◈ 01 — PROJECT OVERVIEW
 
-<p align="center">  
-  <img src="terminal-preview.jpg" width="700">  
+<p align="center">
+  <img src="./assets/terminal-preview.jpg" width="700" alt="ZERTAL TERMINAL Preview">
 </p>
 
 **ZERTAL TERMINAL** is a customized Android terminal environment developed to bring a more distinctive, informative, and personalized experience to **Termux**.
